@@ -3,8 +3,8 @@ import 'package:flutter/widgets.dart';
 import '../models/story.dart';
 
 class SinalMundoController extends ChangeNotifier {
-  int xp = 1250;
-  int level = 3;
+  int xp = 0;
+  int level = 0;
   int completedStories = 0;
   int completedTopics = 0;
   int signsViewed = 0;
