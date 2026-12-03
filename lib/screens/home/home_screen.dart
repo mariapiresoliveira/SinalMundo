@@ -39,7 +39,7 @@ class HomeScreen extends StatelessWidget {
                     const SizedBox(height: 22),
                     LayoutBuilder(
                       builder: (context, constraints) {
-                        final wide = constraints.maxWidth > 780;
+                        final wide = false;
                         final hero = _WelcomePanel();
                         final tree = _TreePanel(
                           progress: (controller.completedStories /
