@@ -47,10 +47,11 @@ class HomeScreen extends StatelessWidget {
                               .clamp(0.0, 1.0)
                               .toDouble(),
                         );
+                  
 
                         if (wide) {
                           return Row(
-                            crossAxisAlignment: CrossAxisAlignment.stretch,
+                            crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
                               Expanded(flex: 6, child: hero),
                               const SizedBox(width: 16),
